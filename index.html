@@ -17,7 +17,7 @@
 <!-- Pega aquí la URL /exec de la implementación de Apps Script -->
 <iframe id="app" allow="clipboard-write" title="Catálogo de Fichas Municipales"></iframe>
 <script>
-  const EXEC_URL = 'PEGA_AQUI_TU_URL_EXEC';
+  const EXEC_URL = 'https://script.google.com/macros/s/AKfycbzt4TvFTWpghfT1QMsfYL9o-0qjC5hUBQih-D0G9T092sSYRtbq1cFrUBSLCPwrtjEw/exec';
   // Pasa el ?m=Municipio del enlace copiado hacia la app
   document.getElementById('app').src = EXEC_URL + location.search;
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
